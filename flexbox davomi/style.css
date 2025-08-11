@@ -1,0 +1,422 @@
+*{
+  
+}
+.kottadiv1{
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 8px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+}
+
+body{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.div1{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div2{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div3{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottadiv2{
+      width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 20px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+    flex-direction: column;
+}
+
+.div4{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div5{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div6{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottadiv3{
+      width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 20px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.div7{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div8{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div9{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div10{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div11{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottadiv4{
+      width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 20px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+.div12{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div13{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div14{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottaddiv5{
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 8px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+}
+
+.div15{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div16{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div17{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottadiv6{
+      width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 8px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+    justify-content: end;
+}
+
+.div18{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div19{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div20{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottadiv7{
+      width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 8px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+    align-items: center;
+}
+
+.div21{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div22{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div23{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottadiv8{
+      width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 20px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+    justify-content: space-around;
+    /* align-items: center; */
+}
+
+.div24{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div25{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div26{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottadiv9{
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 8px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+    align-items: flex-end;
+}
+
+.div27{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div28{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div29{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottadiv10{
+      width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 20px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.div30{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div31{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div32{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.kottadiv8{
+      width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: 1px;
+    padding: 8px;
+    gap: 20px;
+    background-color: rgb(138, 46, 225);
+    display: flex;
+    justify-content: space-evenly;
+    /* align-items: center; */
+}
+
+.div33{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div34{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
+
+.div35{
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: chocolate;
+}
